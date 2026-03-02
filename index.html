@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maher Al-Muaiqly Premium Quran</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <header>
+            <div class="top-bar">
+                <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+            </div>
+            <div class="profile-section">
+                <img src="maher-al-mueaqly.png" alt="Maher Al-Muaiqly" class="profile-img">
+                <div class="profile-txt">
+                    <h1>Maher Al-Muaiqly</h1>
+                    <p class="subtitle">الشيخ ماهر المعيقلي</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="search-container">
+            <i class="fas fa-search"></i>
+            <input type="text" id="search" placeholder="Rechercher une sourate (nom ou numéro)...">
+        </div>
+
+        <div class="list-section">
+            <div class="list-header">
+                <h2 id="list-title">Toutes les Sourates</h2>
+                <span id="surah-count">114</span>
+            </div>
+            <ul id="playlist" class="surah-list">
+                </ul>
+        </div>
+    </div>
+
+    <nav class="floating-nav">
+        <button class="nav-item active" id="nav-home">
+            <i class="fas fa-home"></i>
+            <span>Accueil</span>
+        </button>
+        <button class="nav-item" id="nav-fav">
+            <i class="fas fa-heart"></i>
+            <span>Favoris</span>
+        </button>
+        <button class="nav-item" id="nav-reciters">
+            <i class="fas fa-microphone"></i>
+            <span>Récitateurs</span>
+        </button>
+    </nav>
+
+    <div id="mini-player" class="mini-player">
+        <div class="mini-progress-container"><div id="mini-progress-bar"></div></div>
+        <div class="mini-player-body">
+            <div class="mini-content" id="open-full-player">
+                <img src="maher-al-mueaqly.png" alt="Maher" class="mini-img-thumb">
+                <div class="mini-info">
+                    <span id="mini-track-name">Choisissez une sourate</span>
+                    <small>Maher Al-Muaiqly</small>
+                </div>
+            </div>
+            <div class="mini-controls">
+                <button id="mini-play-pause" class="icon-btn action-btn"><i class="fas fa-play"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div id="full-player" class="player-overlay">
+        <div class="player-bg-blur" style="background-image: url('maher-al-mueaqly.png');"></div>
+        
+        <div class="player-overlay-content">
+            <header class="player-header">
+                <button id="hide-player" class="icon-btn close-btn"><i class="fas fa-chevron-down"></i></button>
+                <div class="header-info">
+                    <span>LECTURE EN COURS</span>
+                    <strong id="full-track-ar">القرآن الكريم</strong>
+                </div>
+                <button class="icon-btn option-btn" id="full-fav-btn"><i class="far fa-heart"></i></button>
+            </header>
+
+            <div class="player-info-large">
+                <div class="img-container">
+                    <img src="maher-al-mueaqly.png" alt="Maher Al-Muaiqly" class="full-img-large" id="rotating-img">
+                </div>
+                <div class="track-details-large">
+                    <h2 id="full-track-name">Nom de la Sourate</h2>
+                    <p class="artist-name">Maher Al-Muaiqly</p>
+                </div>
+            </div>
+
+            <div class="progress-section-large">
+                <div class="time-stamps-large">
+                    <span id="current-time">0:00</span>
+                    <span id="duration-time">0:00</span>
+                </div>
+                <div class="progress-container-large" id="progress-container">
+                    <div class="progress-bar-large" id="progress-bar">
+                        <div class="progress-dot"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls-section-large">
+                <button class="icon-btn secondary-btn" id="prev-btn"><i class="fas fa-step-backward"></i></button>
+                <button class="icon-btn secondary-btn seek-btn" id="back-10"><i class="fas fa-undo"></i><span class="seek-txt">10s</span></button>
+                
+                <button class="icon-btn main-play-btn" id="full-play-pause"><i class="fas fa-play"></i></button>
+                
+                <button class="icon-btn secondary-btn seek-btn" id="forward-10"><i class="fas fa-redo"></i><span class="seek-txt">10s</span></button>
+                <button class="icon-btn secondary-btn" id="next-btn"><i class="fas fa-step-forward"></i></button>
+            </div>
+            
+            <footer class="player-footer">
+                <button class="icon-btn"><i class="fas fa-quote-right"></i></button>
+                <button class="icon-btn"><i class="fas fa-volume-up"></i></button>
+            </footer>
+        </div>
+    </div>
+
+    <audio id="main-audio"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
